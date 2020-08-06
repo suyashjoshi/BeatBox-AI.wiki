@@ -10,7 +10,7 @@ Class : https://ccrma.stanford.edu/workshops/neural-nets-music by Wendy Ju & Dav
 
 2. Put sound files into separate folder under AudioData folder
 
-3. Suyash to upload this sound recordings
+3. Suyash to upload his sound recordings
 
 4. Add the OSC code to the Python notebook so it can send : Prediction, Probability and Class Type as string over OSC
 
